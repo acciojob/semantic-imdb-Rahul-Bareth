@@ -1,2 +1,50 @@
-
 /* Your CSS Code here. */
+body {
+	font-family: Arial, sans-serif;
+	line-height: 1.5;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	background-color: #f4f4f9;
+	color: #333;
+}
+
+header, nav, summary, section, aside, footer {
+	background: #ffffff;
+	padding: 15px 20px;
+	margin-bottom: 15px;
+	border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+
+header h1 {
+      margin: 0;
+      color: #1e293b;
+    }
+
+
+nav a {
+	margin-right: 20px;
+	text-decoration: none;
+	font-weight: bold;
+	color: #2563eb;
+}
+
+
+nav a:hover {
+	text-decoration: underline;
+}
+
+
+aside {
+      background-color: #eef2ff;
+      border-left: 6px solid #4f46e5;
+    }
+
+footer {
+	font-weight: bold;
+	text-align: center;
+	color: #475569;
+}
+
